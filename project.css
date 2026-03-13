@@ -1,0 +1,189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* GLASS EFFECT */
+.glass {
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(253, 55, 55, 0.15);
+}
+
+/* NAVBAR */
+.navbar {
+    width: 93%;
+    padding: 15px 40px;
+    background-color:#faf8fa;
+    color: rgb(0, 6, 10);
+    position:sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #4242cc;
+    font-size: 20px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #e2095c;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 60px 100px;
+    margin-left: 60px;
+    align-items: center;
+}
+
+.title {
+    font-size: 35px;
+
+}
+
+.title span {
+    color: #121414;
+}
+
+.subtitle {
+    margin:25px;
+    font-size: 20px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #5c7cfa;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.linkedin {
+    background: #0077b5;
+}
+.linkedin:hover{
+     transform: scale(1.05);
+
+} 
+
+/* Image */
+.image-card img {
+    width: 280px;
+    border-radius: 30px;
+}
+
+/* ABOUT / SKILLS / CERTIFICATE / CONTACT */
+.about, .skills, .PersonalProfile, .contact,.project {
+    margin: 40px 60px;
+    
+    align-items: center;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #5c7cfa;
+}
+
+/* SKILLS */
+.skill-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.skill-card {
+    margin: 10px;
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CERTIFICATES */
+.cert-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cert-card {
+    margin: 10px;
+    padding: 20px 30px;
+    font-size: 18px;
+    border-radius: 15px;
+}
+
+/* CONTACT */
+.social-icons a {
+    font-size: 30px;
+    margin: 0 15px;
+    transition: .3s;
+}
+
+.insta { color: #E1306C; }
+.whatsapp { color: #25D366; }
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+.footer {
+    margin-top: 15px;
+    opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media ( max-width:600px){
+    body{
+        background-color: rgb(9, 225, 225);
+    }
+
+      .about, .skills, .certificate, .contact {
+        margin: 20px;
+    }
+  
+}
+/* Tablet */
+
+@media (min-width:601px)and (max-width:1024px){
+     body{
+        background-color: rgb(150, 23, 131);
+    }
+}  
+/* Desktop */
+@media (min-width:1025px){
+    body {
+    background: linear-gradient(135deg, #dfe9ff, #f7f7ff);
+    }
+   
+}
